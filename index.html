@@ -1,0 +1,911 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+  <meta charset="UTF-8">
+  <title>探索者まとめ</title>
+
+  <style>
+    /* =====================
+     サイト全体の設定
+  ===================== */
+    body {
+      background: #101010;
+      color: #ddd;
+      font-family: "Yu Gothic", "Meiryo", sans-serif;
+      padding: 20px;
+    }
+
+    /* =====================
+     タイトル
+  ===================== */
+    h1 {
+      text-align: center;
+      color: #c8a2ff;
+      font-weight: normal;
+    }
+
+    /* =====================
+     探索者カード全体
+  ===================== */
+    .container {
+      display: flex;
+      flex-direction: row;
+      flex-wrap: wrap;
+      gap: 20px;
+      justify-content: center;
+      align-items: flex-start;
+    }
+
+    .card {
+      width: 250px;
+      flex-shrink: 0;
+    }
+
+    .card {
+      background: #292929;
+      border: 1px solid #333;
+      border-radius: 12px;
+      padding: 15px;
+      width: 250px;
+    }
+
+
+    .card a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    h1 {
+      text-align: center;
+      font-size: 40px;
+      font-weight: normal;
+      letter-spacing: 6px;
+      margin-bottom: 40px;
+
+      color: #c8a2ff;
+      text-shadow: 0 0 10px #c8a2ff;
+
+      border-bottom: 1px solid #444;
+      display: inline-block;
+      padding-bottom: 10px;
+    }
+
+    /* 情報ブロック */
+    .info {
+      margin-top: 10px;
+      font-size: 13px;
+    }
+
+    /* 1行 */
+    .info p {
+      margin: 4px 0;
+      display: flex;
+      justify-content: space-between;
+      border-bottom: 1px solid #222;
+      padding-bottom: 2px;
+    }
+
+    /* 左側（ラベル） */
+    .label {
+      color: #888;
+    }
+
+    /* 右側（値） */
+    .info p span:last-child {
+      color: #ddd;
+    }
+
+
+    .card:hover .label {
+      color: #fff;
+    }
+
+    .label {
+      color: #c8a2ff;
+    }
+
+    .card {
+      width: 250px;
+      flex-shrink: 0;
+      transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+    }
+
+    .card:hover {
+      transform: scale(1.04);
+      border-color: #c8a2ff;
+      box-shadow: 0 0 18px rgba(200, 162, 255, 0.35);
+    }
+
+    .card-link {
+      display: block;
+      color: inherit;
+      text-decoration: none;
+    }
+
+ .card img {
+  width: 100%;
+  height: 300px;
+  object-fit: contain;
+  object-position: center;
+  background: #111;
+  border-radius: 8px;
+}
+
+.hioi-img {
+  transform: scale(1.25);
+}
+  </style>
+</head>
+
+<body>
+
+  <!-- =====================
+     サイトタイトル
+===================== -->
+  <h1>探索者まとめ</h1>
+
+  <!-- =====================
+     探索者カード一覧
+===================== -->
+  <div class="container">
+    <!-- =====================
+     薪炎 火追
+===================== -->
+    <div class="card">
+      <a href="hioi.html" class="card-link">
+        <img src="立ち絵/薪炎火追.png" alt="薪炎火追">
+
+        <h2>薪炎 火追</h2>
+
+        <div class="info">
+          <p><span class="label">年齢</span>15歳</p>
+          <p><span class="label">性別</span>男性</p>
+          <p><span class="label">職業</span>車掌</p>
+        </div>
+
+      </a>
+    </div>
+
+    <!-- =====================
+     冷水 せせら
+===================== -->
+    <div class="card">
+      <a href="hioi.html" class="card-link">
+        <img src="立ち絵/冷水せせら.png" alt="冷水 せせら">
+
+        <h2>冷水 せせら</h2>
+
+        <div class="info">
+          <p><span class="label">年齢</span>16歳</p>
+          <p><span class="label">性別</span>男性</p>
+          <p><span class="label">職業</span>高校生</p>
+        </div>
+
+      </a>
+    </div>
+ <!-- =====================
+         笑崎 小声
+    ===================== -->
+    <div class="card">
+      <a href="kuge.html" class="card-link">
+        <img src="立ち絵/笑崎小声.png" alt="笑崎 小声">
+    
+        <h2>笑崎 小声</h2>
+    
+        <div class="info">
+          <p><span class="label">年齢</span>20歳</p>
+          <p><span class="label">性別</span>男性</p>
+          <p><span class="label">職業</span>大学生</p>
+        </div>
+    
+      </a>
+    </div>
+
+ <!-- =====================
+         己ヶ峠 廃棄
+    ===================== -->
+    <div class="card">
+      <a href="kuge.html" class="card-link">
+        <img src="立ち絵/己ヶ峠廃棄.png" alt="己ヶ峠 廃棄">
+    
+        <h2>己ヶ峠 廃棄</h2>
+    
+        <div class="info">
+          <p><span class="label">年齢</span>49歳</p>
+          <p><span class="label">性別</span>男性</p>
+          <p><span class="label">職業</span>刑事</p>
+        </div>
+    
+      </a>
+    </div>
+
+     <!-- =====================
+         阿Q
+    ===================== -->
+    <div class="card">
+      <a href="kuge.html" class="card-link">
+        <img src="立ち絵/阿Q.png" alt="阿Q">
+    
+        <h2>阿Q</h2>
+    
+        <div class="info">
+          <p><span class="label">年齢</span>26歳</p>
+          <p><span class="label">性別</span>男性</p>
+          <p><span class="label">職業</span>殺し屋</p>
+        </div>
+    
+      </a>
+    </div>
+
+     <!-- =====================
+         水原 達也
+    ===================== -->
+    <div class="card">
+      <a href="kuge.html" class="card-link">
+        <img src="立ち絵/水原達也.png" alt="水原 達也">
+    
+        <h2>水原 達也</h2>
+    
+        <div class="info">
+          <p><span class="label">年齢</span>21歳</p>
+          <p><span class="label">性別</span>男性</p>
+          <p><span class="label">職業</span>居酒屋バイト</p>
+        </div>
+    
+      </a>
+    </div>
+
+     <!-- =====================
+         稚児守 二兎
+    ===================== -->
+    <div class="card">
+      <a href="kuge.html" class="card-link">
+        <img src="立ち絵/稚児守二兎.png" alt="稚児守 二兎">
+    
+        <h2>稚児守 二兎</h2>
+    
+        <div class="info">
+          <p><span class="label">年齢</span>25歳</p>
+          <p><span class="label">性別</span>男性</p>
+          <p><span class="label">職業</span>マネージャー</p>
+        </div>
+    
+      </a>
+    </div>
+
+     <!-- =====================
+         氷室 ユキ
+    ===================== -->
+    <div class="card">
+      <a href="kuge.html" class="card-link">
+        <img src="立ち絵/氷室ユキ.png" alt="氷室 ユキ">
+    
+        <h2>氷室 ユキ</h2>
+    
+        <div class="info">
+          <p><span class="label">年齢</span>17歳</p>
+          <p><span class="label">性別</span>男性</p>
+          <p><span class="label">職業</span>高校生</p>
+        </div>
+    
+      </a>
+    </div>
+
+     <!-- =====================
+         移気 兎吊
+    ===================== -->
+    <div class="card">
+      <a href="kuge.html" class="card-link">
+        <img src="立ち絵/移気兎吊.png" alt="移気 兎吊">
+    
+        <h2>移気 兎吊</h2>
+    
+        <div class="info">
+          <p><span class="label">年齢</span>17歳</p>
+          <p><span class="label">性別</span>男性</p>
+          <p><span class="label">職業</span>高校生</p>
+        </div>
+    
+      </a>
+    </div>
+
+     <!-- =====================
+         臍帯 胞衣
+    ===================== -->
+    <div class="card">
+      <a href="kuge.html" class="card-link">
+        <img src="立ち絵/臍帯胞衣.png" alt="臍帯 胞衣">
+    
+        <h2>臍帯 胞衣</h2>
+    
+        <div class="info">
+          <p><span class="label">年齢</span>21歳</p>
+          <p><span class="label">性別</span>男性</p>
+          <p><span class="label">職業</span>刑事のお手伝い</p>
+        </div>
+    
+      </a>
+    </div>
+
+         <!-- =====================
+         冬扇 夏炉
+    ===================== -->
+    <div class="card">
+      <a href="kuge.html" class="card-link">
+        <img src="立ち絵/冬扇夏炉.png" alt="冬扇 夏炉">
+    
+        <h2>冬扇 夏炉</h2>
+    
+        <div class="info">
+          <p><span class="label">年齢</span>23歳</p>
+          <p><span class="label">性別</span>男性</p>
+          <p><span class="label">職業</span>コンビニ店員</p>
+        </div>
+    
+      </a>
+    </div>
+
+         <!-- =====================
+         合鍵 間(2P)
+    ===================== -->
+    <div class="card">
+      <a href="kuge.html" class="card-link">
+        <img src="立ち絵/合鍵間(2P).png" alt="合鍵 間">
+    
+        <h2>合鍵 間(2P)</h2>
+    
+        <div class="info">
+          <p><span class="label">年齢</span>25歳</p>
+          <p><span class="label">性別</span>男性</p>
+          <p><span class="label">職業</span>殺し屋</p>
+        </div>
+    
+      </a>
+    </div>
+
+         <!-- =====================
+         うれし野 胎児
+    ===================== -->
+    <div class="card">
+      <a href="kuge.html" class="card-link">
+        <img src="立ち絵/うれし野胎児.png" alt="うれし野 胎児">
+    
+        <h2>うれし野 胎児</h2>
+    
+        <div class="info">
+          <p><span class="label">年齢</span>19歳</p>
+          <p><span class="label">性別</span>男性</p>
+          <p><span class="label">職業</span>大学生</p>
+        </div>
+    
+      </a>
+    </div>
+
+     <!-- =====================
+         畜生腹 人人人
+    ===================== -->
+    <div class="card">
+      <a href="kuge.html" class="card-link">
+        <img src="立ち絵/畜生腹人人人.png" alt="畜生腹 人人人">
+    
+        <h2>畜生腹 人人人</h2>
+    
+        <div class="info">
+          <p><span class="label">年齢</span>34歳</p>
+          <p><span class="label">性別</span>男性</p>
+          <p><span class="label">職業</span>何でも屋</p>
+        </div>
+    
+      </a>
+    </div>
+
+         <!-- =====================
+         初口 キスメ
+    ===================== -->
+    <div class="card">
+      <a href="kuge.html" class="card-link">
+        <img src="立ち絵/初口キスメ(表).png" alt="初口 キスメ">
+    
+        <h2>初口 キスメ</h2>
+    
+        <div class="info">
+          <p><span class="label">年齢</span>37歳</p>
+          <p><span class="label">性別</span>男性</p>
+          <p><span class="label">職業</span>フリーター</p>
+        </div>
+    
+      </a>
+    </div>
+
+         <!-- =====================
+         ブックエンド
+    ===================== -->
+    <div class="card">
+      <a href="kuge.html" class="card-link">
+        <img src="立ち絵/ブックエンド.png" alt="ブックエンド">
+    
+        <h2>ブックエンド</h2>
+    
+        <div class="info">
+          <p><span class="label">年齢</span>12歳</p>
+          <p><span class="label">性別</span>男性</p>
+          <p><span class="label">職業</span>なし</p>
+        </div>
+    
+      </a>
+    </div>
+
+             <!-- =====================
+         傘坂 限度
+    ===================== -->
+    <div class="card">
+      <a href="kuge.html" class="card-link">
+        <img src="立ち絵/傘坂限度.png" alt="傘坂 限度">
+    
+        <h2>傘坂 限度</h2>
+    
+        <div class="info">
+          <p><span class="label">年齢</span>32歳</p>
+          <p><span class="label">性別</span>男性</p>
+          <p><span class="label">職業</span>バーのオーナー</p>
+        </div>
+    
+      </a>
+    </div>
+
+             <!-- =====================
+         啞心 三六
+    ===================== -->
+    <div class="card">
+      <a href="kuge.html" class="card-link">
+        <img src="立ち絵/啞心三六.png" alt="啞心 三六">
+    
+        <h2>啞心 三六</h2>
+    
+        <div class="info">
+          <p><span class="label">年齢</span>28歳</p>
+          <p><span class="label">性別</span>男性</p>
+          <p><span class="label">職業</span>隠居</p>
+        </div>
+    
+      </a>
+    </div>
+
+             <!-- =====================
+         親切 清田楼
+    ===================== -->
+    <div class="card">
+      <a href="kuge.html" class="card-link">
+        <img src="立ち絵/親切清田楼.png" alt="親切 清田楼">
+    
+        <h2>親切 清田楼</h2>
+    
+        <div class="info">
+          <p><span class="label">年齢</span>39歳</p>
+          <p><span class="label">性別</span>男性</p>
+          <p><span class="label">職業</span>研究者</p>
+        </div>
+    
+      </a>
+    </div>
+
+             <!-- =====================
+         骨甕 則法
+    ===================== -->
+    <div class="card">
+      <a href="kuge.html" class="card-link">
+        <img src="立ち絵/骨甕則法.png" alt="骨甕 則法">
+    
+        <h2>骨甕 則法</h2>
+    
+        <div class="info">
+          <p><span class="label">年齢</span>38歳</p>
+          <p><span class="label">性別</span>男性</p>
+          <p><span class="label">職業</span>刑事</p>
+        </div>
+    
+      </a>
+    </div>
+
+             <!-- =====================
+         合鍵 真人
+    ===================== -->
+    <div class="card">
+      <a href="kuge.html" class="card-link">
+        <img src="立ち絵/合鍵真人-中学生制服-.png" alt="合鍵 真人">
+    
+        <h2>合鍵 真人</h2>
+    
+        <div class="info">
+          <p><span class="label">年齢</span>15歳</p>
+          <p><span class="label">性別</span>男性</p>
+          <p><span class="label">職業</span>中学生</p>
+        </div>
+    
+      </a>
+    </div>
+
+         <!-- =====================
+         切妻 香炉
+    ===================== -->
+    <div class="card">
+      <a href="kuge.html" class="card-link">
+        <img src="立ち絵/切妻香炉.png" alt="切妻 香炉">
+    
+        <h2>切妻 香炉</h2>
+    
+        <div class="info">
+          <p><span class="label">年齢</span>21歳</p>
+          <p><span class="label">性別</span>男性</p>
+          <p><span class="label">職業</span>アパレル定員</p>
+        </div>
+    
+      </a>
+    </div>
+
+         <!-- =====================
+         伏羲
+    ===================== -->
+    <div class="card">
+      <a href="kuge.html" class="card-link">
+        <img src="立ち絵/伏羲.png" alt="伏羲">
+    
+        <h2>伏羲</h2>
+    
+        <div class="info">
+          <p><span class="label">年齢</span>46歳</p>
+          <p><span class="label">性別</span>男性</p>
+          <p><span class="label">職業</span>孤児院の経営者</p>
+        </div>
+    
+      </a>
+    </div>
+
+             <!-- =====================
+         仁藤 命愛
+    ===================== -->
+    <div class="card">
+      <a href="kuge.html" class="card-link">
+        <img src="立ち絵/仁藤命愛.png" alt="仁藤 命愛">
+    
+        <h2>仁藤 命愛</h2>
+    
+        <div class="info">
+          <p><span class="label">年齢</span>20歳</p>
+          <p><span class="label">性別</span>男性</p>
+          <p><span class="label">職業</span>大学生(不登校)</p>
+        </div>
+    
+      </a>
+    </div>
+
+             <!-- =====================
+         稚児守 一途
+    ===================== -->
+    <div class="card">
+      <a href="kuge.html" class="card-link">
+        <img src="立ち絵/稚児守一途.png" alt="稚児守 一途">
+    
+        <h2>稚児守 一途</h2>
+    
+        <div class="info">
+          <p><span class="label">年齢</span>21歳</p>
+          <p><span class="label">性別</span>男性</p>
+          <p><span class="label">職業</span>地下ドル系メンコン店員</p>
+        </div>
+    
+      </a>
+    </div>
+
+             <!-- =====================
+         県道 犬歯
+    ===================== -->
+    <div class="card">
+      <a href="kuge.html" class="card-link">
+        <img src="立ち絵/県道犬歯.png" alt="県道 犬歯">
+    
+        <h2>県道 犬歯</h2>
+    
+        <div class="info">
+          <p><span class="label">年齢</span>18歳</p>
+          <p><span class="label">性別</span>男性</p>
+          <p><span class="label">職業</span>高校生</p>
+        </div>
+    
+      </a>
+    </div>
+
+             <!-- =====================
+         浅桐 大陽
+    ===================== -->
+    <div class="card">
+      <a href="kuge.html" class="card-link">
+        <img src="立ち絵/浅桐大陽.png" alt="浅桐 大陽">
+    
+        <h2>浅桐 大陽</h2>
+    
+        <div class="info">
+          <p><span class="label">年齢</span>26歳</p>
+          <p><span class="label">性別</span>男性</p>
+          <p><span class="label">職業</span>整備士</p>
+        </div>
+    
+      </a>
+    </div>
+
+             <!-- =====================
+         合鍵 間
+    ===================== -->
+    <div class="card">
+      <a href="kuge.html" class="card-link">
+        <img src="立ち絵/合鍵間.png" alt="合鍵 間">
+    
+        <h2>合鍵 間</h2>
+    
+        <div class="info">
+          <p><span class="label">年齢</span>26歳</p>
+          <p><span class="label">性別</span>男性</p>
+          <p><span class="label">職業</span>店主代理</p>
+        </div>
+    
+      </a>
+    </div>
+
+             <!-- =====================
+         道幸 明
+    ===================== -->
+    <div class="card">
+      <a href="kuge.html" class="card-link">
+        <img src="立ち絵/道幸明.png" alt="道幸 明">
+    
+        <h2>道幸 明</h2>
+    
+        <div class="info">
+          <p><span class="label">年齢</span>19歳</p>
+          <p><span class="label">性別</span>男性</p>
+          <p><span class="label">職業</span>バイク屋</p>
+        </div>
+    
+      </a>
+    </div>
+
+             <!-- =====================
+         大鋸屑 鸚鵡
+    ===================== -->
+    <div class="card">
+      <a href="kuge.html" class="card-link">
+        <img src="立ち絵/大鋸屑鸚鵡.png" alt="大鋸屑 鸚鵡">
+    
+        <h2>大鋸屑 鸚鵡</h2>
+    
+        <div class="info">
+          <p><span class="label">年齢</span>28歳</p>
+          <p><span class="label">性別</span>男性</p>
+          <p><span class="label">職業</span>刑事</p>
+        </div>
+    
+      </a>
+    </div>
+
+             <!-- =====================
+         オットー・リヒウィッシュネス
+    ===================== -->
+    <div class="card">
+      <a href="kuge.html" class="card-link">
+        <img src="立ち絵/オットー・リヒウィッシュネス.png" alt="オットー・リヒウィッシュネス">
+    
+        <h2>オットー・リヒウィッシュネス</h2>
+    
+        <div class="info">
+          <p><span class="label">年齢</span>30歳</p>
+          <p><span class="label">性別</span>男性</p>
+          <p><span class="label">職業</span>エージェント</p>
+        </div>
+    
+      </a>
+    </div>
+
+           <!-- =====================
+         ベンシー
+    ===================== -->
+    <div class="card">
+      <a href="kuge.html" class="card-link">
+        <img src="立ち絵/ベンシー.png" alt="ベンシー">
+    
+        <h2>ベンシー</h2>
+    
+        <div class="info">
+          <p><span class="label">年齢</span>人類が続く限り</p>
+          <p><span class="label">性別</span>女性</p>
+          <p><span class="label">職業</span>黄金の夜明け団団員</p>
+        </div>
+    
+      </a>
+    </div>
+
+             <!-- =====================
+         枯涸川 黄金
+    ===================== -->
+    <div class="card">
+      <a href="kuge.html" class="card-link">
+        <img src="立ち絵/枯涸川黄金.png" alt="枯涸川 黄金">
+    
+        <h2>枯涸川 黄金</h2>
+    
+        <div class="info">
+          <p><span class="label">年齢</span>26歳</p>
+          <p><span class="label">性別</span>男性</p>
+          <p><span class="label">職業</span>外科医</p>
+        </div>
+    
+      </a>
+    </div>
+
+             <!-- =====================
+         クライン
+    ===================== -->
+    <div class="card">
+      <a href="kuge.html" class="card-link">
+        <img src="立ち絵/クライン.png" alt="クライン">
+    
+        <h2>クライン</h2>
+    
+        <div class="info">
+          <p><span class="label">年齢</span>不明</p>
+          <p><span class="label">性別</span>不明</p>
+          <p><span class="label">職業</span>不明</p>
+        </div>
+    
+      </a>
+    </div>
+
+             <!-- =====================
+         プロビデンス
+    ===================== -->
+    <div class="card">
+      <a href="kuge.html" class="card-link">
+        <img src="立ち絵/プロビデンス.png" alt="プロビデンス">
+    
+        <h2>プロビデンス</h2>
+    
+        <div class="info">
+          <p><span class="label">年齢</span>32歳</p>
+          <p><span class="label">性別</span>男性</p>
+          <p><span class="label">職業</span>技師</p>
+        </div>
+    
+      </a>
+    </div>
+
+             <!-- =====================
+         井上弘樹
+    ===================== -->
+    <div class="card">
+      <a href="kuge.html" class="card-link">
+        <img src="立ち絵/井上弘樹.png" alt="井上弘樹">
+    
+        <h2>井上弘樹</h2>
+    
+        <div class="info">
+          <p><span class="label">年齢</span>22歳</p>
+          <p><span class="label">性別</span>男性</p>
+          <p><span class="label">職業</span>水波団団員</p>
+        </div>
+    
+      </a>
+    </div>
+
+             <!-- =====================
+         左 鞆屋
+    ===================== -->
+    <div class="card">
+      <a href="kuge.html" class="card-link">
+        <img src="立ち絵/左鞆屋.png" alt="左 鞆屋">
+    
+        <h2>左 鞆屋</h2>
+    
+        <div class="info">
+          <p><span class="label">年齢</span>20歳</p>
+          <p><span class="label">性別</span>男性</p>
+          <p><span class="label">職業</span>フリーター</p>
+        </div>
+    
+      </a>
+    </div>
+
+             <!-- =====================
+         多々良 シド
+    ===================== -->
+    <div class="card">
+      <a href="kuge.html" class="card-link">
+        <img src="立ち絵/多々良シド.png" alt="多々良 シド">
+    
+        <h2>多々良 シド</h2>
+    
+        <div class="info">
+          <p><span class="label">年齢</span>23歳</p>
+          <p><span class="label">性別</span>男性</p>
+          <p><span class="label">職業</span>オカルト雑誌記者</p>
+        </div>
+    
+      </a>
+    </div>
+
+             <!-- =====================
+         朋来 道
+    ===================== -->
+    <div class="card">
+      <a href="kuge.html" class="card-link">
+        <img src="立ち絵/朋来道.png" alt="朋来 道">
+    
+        <h2>朋来 道</h2>
+    
+        <div class="info">
+          <p><span class="label">年齢</span>30代？</p>
+          <p><span class="label">性別</span>男性</p>
+          <p><span class="label">職業</span>不明</p>
+        </div>
+    
+      </a>
+    </div>
+
+         <!-- =====================
+         親切 翼
+    ===================== -->
+    <div class="card">
+      <a href="kuge.html" class="card-link">
+        <img src="立ち絵/親切翼.png" alt="親切 翼">
+    
+        <h2>親切 翼</h2>
+    
+        <div class="info">
+          <p><span class="label">年齢</span>20代</p>
+          <p><span class="label">性別</span>男性</p>
+          <p><span class="label">職業</span>フリーター</p>
+        </div>
+    
+      </a>
+    </div>
+    
+    <!-- =====================
+         病葉 空花
+    ===================== -->
+    <div class="card">
+      <a href="kuge.html" class="card-link">
+        <img src="立ち絵/病葉空花.png" alt="病葉空花">
+    
+        <h2>病葉 空花</h2>
+    
+        <div class="info">
+          <p><span class="label">年齢</span>28歳</p>
+          <p><span class="label">性別</span>男性</p>
+          <p><span class="label">職業</span>探偵</p>
+        </div>
+    
+      </a>
+    </div>
+    <!-- =====================
+     橙 零一
+===================== -->
+    <div class="card">
+      <a href="zeroiti.html" class="card-link">
+        <img src="立ち絵/橙零一.png" alt="橙零一">
+
+        <h2>橙 零一</h2>
+
+        <div class="info">
+          <p><span class="label">年齢</span>33歳</p>
+          <p><span class="label">性別</span>男性</p>
+          <p><span class="label">職業</span>刑事</p>
+        </div>
+
+      </a>
+    </div>
+
+
+  </div>
+
+</body>
+
+</html>
